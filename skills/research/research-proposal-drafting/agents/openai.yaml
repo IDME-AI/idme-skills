@@ -1,0 +1,6 @@
+interface:
+  display_name: "研究方案撰写"
+  short_description: "把研究问题转成目标、方法路线、预期结果、风险和待补依据"
+  default_prompt: "请使用 $research-proposal-drafting，根据研究目标和已有材料拟定研究方案，列出尚待确定的设计细节。"
+policy:
+  allow_implicit_invocation: true

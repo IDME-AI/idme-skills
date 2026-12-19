@@ -1,0 +1,6 @@
+interface:
+  display_name: "论文对比"
+  short_description: "按统一维度横向比较论文、梳理差异并评估结果可比条件"
+  default_prompt: "请使用 $research-paper-comparison，按研究问题、方法、数据和评估方式比较这些论文，说明哪些结果可以直接比较。"
+policy:
+  allow_implicit_invocation: true

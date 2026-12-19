@@ -1,0 +1,6 @@
+interface:
+  display_name: "计算机实验设计"
+  short_description: "规划数据划分、基线、消融、指标、统计与可复现实验记录"
+  default_prompt: "请使用 $research-cs-experiment-design，为这个方法设计可复现的实验，规划基线、消融和评价指标。"
+policy:
+  allow_implicit_invocation: true

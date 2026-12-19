@@ -1,0 +1,6 @@
+interface:
+  display_name: "计算机实验结果分析"
+  short_description: "解释实验指标、基线、消融和误差并标明稳健性与结论边界"
+  default_prompt: "请使用 $research-cs-result-analysis，解读实验结果，说明相对基线的变化、误差来源和结论边界。"
+policy:
+  allow_implicit_invocation: true

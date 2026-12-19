@@ -1,0 +1,6 @@
+interface:
+  display_name: "论文模拟审稿"
+  short_description: "评估论文问题、方法、证据和表达，提供分级且可执行的修改意见"
+  default_prompt: "请使用 $research-paper-review，模拟审稿，按优先级列出主要问题、次要问题和可执行的修改建议。"
+policy:
+  allow_implicit_invocation: true

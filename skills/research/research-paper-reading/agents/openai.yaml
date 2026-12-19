@@ -1,0 +1,6 @@
+interface:
+  display_name: "论文精读"
+  short_description: "分层阅读论文，解释研究问题、方法结果并标出证据与阅读限制"
+  default_prompt: "请使用 $research-paper-reading，解释这篇论文的研究问题、方法和结论，标明关键证据与局限。"
+policy:
+  allow_implicit_invocation: true

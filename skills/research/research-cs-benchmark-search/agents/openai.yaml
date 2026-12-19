@@ -1,0 +1,6 @@
+interface:
+  display_name: "计算机基准检索"
+  short_description: "检索和核实 Benchmark、数据集、指标、基线、版本与许可限制"
+  default_prompt: "请使用 $research-cs-benchmark-search，比较适合这项任务的基准、数据集和指标，核实版本和许可限制。"
+policy:
+  allow_implicit_invocation: true

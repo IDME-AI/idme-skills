@@ -1,0 +1,6 @@
+interface:
+  display_name: "计算机实验数据准备"
+  short_description: "检查数据质量、标签、重复和泄漏风险并记录处理与划分依据"
+  default_prompt: "请使用 $research-cs-data-preparation，检查数据质量和泄漏风险，给出可追溯的清洗与划分步骤。"
+policy:
+  allow_implicit_invocation: true

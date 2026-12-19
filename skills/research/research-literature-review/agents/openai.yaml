@@ -1,0 +1,6 @@
+interface:
+  display_name: "文献综述"
+  short_description: "组织综述问题、检索筛选、研究主题综合并说明证据局限"
+  default_prompt: "请使用 $research-literature-review，按主题综合这组论文，说明主要共识、争议和证据局限。"
+policy:
+  allow_implicit_invocation: true

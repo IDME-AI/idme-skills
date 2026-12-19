@@ -1,0 +1,6 @@
+interface:
+  display_name: "文献引用管理"
+  short_description: "核对引用元数据、重复条目、格式、DOI及文内文末对应关系"
+  default_prompt: "请使用 $research-citation-management，核对参考文献的元数据和文内引用，按要求统一格式并列出待核项。"
+policy:
+  allow_implicit_invocation: true

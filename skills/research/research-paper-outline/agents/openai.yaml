@@ -1,0 +1,6 @@
+interface:
+  display_name: "论文大纲设计"
+  short_description: "规划论文论证主线、章节职责、证据安排、段落衔接和待补内容"
+  default_prompt: "请使用 $research-paper-outline，围绕核心主张规划论文大纲，明确各章节的论点和证据安排。"
+policy:
+  allow_implicit_invocation: true

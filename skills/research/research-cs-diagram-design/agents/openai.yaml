@@ -1,0 +1,6 @@
+interface:
+  display_name: "计算机架构与流程图绘制"
+  short_description: "把研究方法组织成清晰可编辑的架构图、流程图或机制示意图"
+  default_prompt: "请使用 $research-cs-diagram-design，根据方法描述设计可编辑的系统架构图或流程图。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "深地微震事件质检与班报"
+  short_description: "复核深埋隧道微震目录，分离爆破与缺测，生成可追溯的图表班报"
+  default_prompt: "请使用 $field-microseismic-qc 运行内置示例，生成微震班报并解释哪些记录需要复核。"

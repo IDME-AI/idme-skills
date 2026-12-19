@@ -1,0 +1,6 @@
+interface:
+  display_name: "学术文献检索"
+  short_description: "围绕主题构造检索式、筛选文献、核验来源并记录检索边界"
+  default_prompt: "请使用 $research-literature-search，围绕给定主题构造检索式，核实候选论文并记录筛选依据。"
+policy:
+  allow_implicit_invocation: true

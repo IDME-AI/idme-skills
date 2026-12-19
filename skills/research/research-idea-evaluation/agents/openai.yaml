@@ -1,0 +1,6 @@
+interface:
+  display_name: "研究构想评估"
+  short_description: "比较研究构想的新颖性、价值、可行性、风险和最小验证步骤"
+  default_prompt: "请使用 $research-idea-evaluation，评估这个构想的新颖性、价值、可行性和风险，给出最小验证方案。"
+policy:
+  allow_implicit_invocation: true

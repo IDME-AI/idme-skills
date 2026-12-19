@@ -1,0 +1,4 @@
+interface:
+  display_name: "岩石真三轴试验设计"
+  short_description: "设计岩石真三轴试验，核对加载路径、试件分组与三向载荷"
+  default_prompt: "请使用 $research-true-triaxial-design 设计花岗岩中间主应力效应试验，并列出上机前待核项。"

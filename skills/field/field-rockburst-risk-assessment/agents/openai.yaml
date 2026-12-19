@@ -1,0 +1,4 @@
+interface:
+  display_name: "岩爆风险评估"
+  short_description: "按工程区段和时窗对照项目判据，汇总岩爆风险证据、冲突与复核事项"
+  default_prompt: "请用 $field-rockburst-risk-assessment，按区段核对项目岩爆判据、地质记录和监测资料，给出评估草稿并注明无法判定的部分。"

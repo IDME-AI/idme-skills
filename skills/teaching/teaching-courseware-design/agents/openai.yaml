@@ -1,0 +1,4 @@
+interface:
+  display_name: "教学课件制作"
+  short_description: "将教案与教材转成可编辑的课堂演示文稿，配上讲解提示和互动题"
+  default_prompt: "请用 $teaching-courseware-design，把本节教案做成可编辑课件，附教师讲稿、课堂提问和分步揭示的例题。"

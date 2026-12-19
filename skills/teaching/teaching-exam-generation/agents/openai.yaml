@@ -1,0 +1,4 @@
+interface:
+  display_name: "习题与试卷生成"
+  short_description: "根据教学目标编制习题与试卷，配套参考答案、评分细则和分值核对"
+  default_prompt: "请用 $teaching-exam-generation，围绕所附章节编一份限时测验，将学生卷和带分步评分标准的教师卷分开。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "应力场预测"
+  short_description: "结合地应力实测和模型工况预测应力分布，核对验证误差及适用范围"
+  default_prompt: "请用 $field-stress-prediction，核对实测点、坐标与工况，估计目标区段的应力分布，单列留出验证误差和不能外推的区域。"

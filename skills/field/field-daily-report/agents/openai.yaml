@@ -1,0 +1,4 @@
+interface:
+  display_name: "日报生成"
+  short_description: "汇总各班次的施工进度、监测与交接事项，核对跨日记录和重复计量"
+  default_prompt: "请用 $field-daily-report，将各班记录合并为工程日报，核对完成量、跨班事件和未闭环事项，标明来源。"

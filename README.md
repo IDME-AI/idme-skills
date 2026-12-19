@@ -1,8 +1,8 @@
 # IDME Skills
 
-IDME Skills 提供 29 项中文技能，帮助你核对论文结论与实验数据、把教材章节转成课堂活动，或从现场监测记录中找出需要复核的事件。
+IDME Skills 提供 34 项技能，帮助你核对论文结论与实验数据、把教材章节转成课堂活动，或从现场监测记录中找出需要复核的事件。
 
-[科研 · 22](#科研技能)　·　[教学 · 3](#教学技能)　·　[现场 · 4](#现场技能)　·　[如何使用](#如何使用)
+[科研 · 22](#科研技能)　·　[教学 · 5](#教学技能)　·　[现场 · 7](#现场技能)　·　[如何使用](#如何使用)
 
 ## 科研技能
 
@@ -13,7 +13,7 @@ IDME Skills 提供 29 项中文技能，帮助你核对论文结论与实验数�
 | 技能 | 用途 | 调用名 |
 | --- | --- | --- |
 | [学术文献检索](skills/research/research-literature-search/SKILL.md) | 按研究问题设计检索式，筛选论文并核实来源 | `research-literature-search` |
-| [文献综述](skills/research/research-literature-review/SKILL.md) | 按主题归纳多篇论文的共识、分歧和证据局限 | `research-literature-review` |
+| [文献综述](skills/research/research-literature-review/SKILL.md) | 撰写领域知识综述，按主题梳理共识、分歧和证据局限 | `research-literature-review` |
 | [论文精读](skills/research/research-paper-reading/SKILL.md) | 把单篇论文的核心主张与方法、图表和证据逐一对应 | `research-paper-reading` |
 | [论文对比](skills/research/research-paper-comparison/SKILL.md) | 对比多篇论文的数据、方法与指标，标出哪些结果可以直接比较 | `research-paper-comparison` |
 | [文献引用管理](skills/research/research-citation-management/SKILL.md) | 核对作者、年份、DOI 和引用格式，找出重复或漏引的条目 | `research-citation-management` |
@@ -23,7 +23,7 @@ IDME Skills 提供 29 项中文技能，帮助你核对论文结论与实验数�
 | 技能 | 用途 | 调用名 |
 | --- | --- | --- |
 | [研究空白识别](skills/research/research-gap-analysis/SKILL.md) | 追溯候选选题的文献依据，核查相近研究是否已回答该问题 | `research-gap-analysis` |
-| [研究构想评估](skills/research/research-idea-evaluation/SKILL.md) | 比较不同构想的价值、可行性和风险，提出成本较低的验证步骤 | `research-idea-evaluation` |
+| [研究构想评估](skills/research/research-idea-evaluation/SKILL.md) | 开展科研选题评估，比较新颖性、可行性和验证成本 | `research-idea-evaluation` |
 | [研究方案撰写](skills/research/research-proposal-drafting/SKILL.md) | 把研究问题写成含目标、方法、预期结果和待决事项的方案 | `research-proposal-drafting` |
 
 ### 计算机科学
@@ -45,7 +45,7 @@ IDME Skills 提供 29 项中文技能，帮助你核对论文结论与实验数�
 | [采矿数据准备](skills/research/research-mining-data-preparation/SKILL.md) | 统一时间、测点、单位与工况，保留清洗结果和原始记录的对应关系 | `research-mining-data-preparation` |
 | [采矿数值模拟分析](skills/research/research-mining-simulation-analysis/SKILL.md) | 对比模拟工况，分析参数敏感性并用实测数据校核 | `research-mining-simulation-analysis` |
 | [采矿研究结果分析](skills/research/research-mining-result-analysis/SKILL.md) | 结合试验、监测和模拟结果，比较可能的机理解释 | `research-mining-result-analysis` |
-| [采矿工程示意图绘制](skills/research/research-mining-diagram-design/SKILL.md) | 根据工程资料绘制可编辑的巷道、通风网络或测点布置图 | `research-mining-diagram-design` |
+| [采矿工程示意图绘制](skills/research/research-mining-diagram-design/SKILL.md) | 用于采矿工程制图，绘制可编辑的巷道、通风网络或测点布置示意图 | `research-mining-diagram-design` |
 
 ### 论文写作与评审
 
@@ -57,24 +57,29 @@ IDME Skills 提供 29 项中文技能，帮助你核对论文结论与实验数�
 
 ## 教学技能
 
-[使用示例 · 教材解读与课堂设计](skills/teaching/README.md)
+[使用示例 · 教案、课件与试卷](skills/teaching/README.md)
 
 | 技能 | 用途 | 调用名 |
 | --- | --- | --- |
-| [教材精读](skills/teaching/teaching-textbook-reading/SKILL.md) | 从教材章节中提炼先修知识、公式适用条件和易错点，设计自测题 | `teaching-textbook-reading` |
+| [教材精读](skills/teaching/teaching-textbook-reading/SKILL.md) | 按章节开展教材知识梳理，提炼公式适用条件、易错点与自测题 | `teaching-textbook-reading` |
 | [学术专著研读](skills/teaching/teaching-monograph-reading/SKILL.md) | 沿章节追踪核心概念与关键论证，整理争议和研讨问题 | `teaching-monograph-reading` |
-| [课程设计](skills/teaching/teaching-course-design/SKILL.md) | 根据学情、课时和目标安排课堂活动、练习与评价 | `teaching-course-design` |
+| [课程设计](skills/teaching/teaching-course-design/SKILL.md) | 支持课程教案编写，按课时安排教师示范、学生练习与评价 | `teaching-course-design` |
+| [教学课件制作](skills/teaching/teaching-courseware-design/SKILL.md) | 将教案与教材转成可编辑的课堂演示文稿，配上讲解提示和互动题 | `teaching-courseware-design` |
+| [习题与试卷生成](skills/teaching/teaching-exam-generation/SKILL.md) | 根据教学目标编制习题与试卷，配套参考答案、评分细则和分值核对 | `teaching-exam-generation` |
 
 ## 现场技能
 
-[使用示例 · 巡检、监测与微震班报](skills/field/README.md)
+[使用示例 · 现场日报、监测与风险评估](skills/field/README.md)
 
 | 技能 | 用途 | 调用名 |
 | --- | --- | --- |
 | [矿山现场记录整理](skills/field/field-mining-records/SKILL.md) | 按时间和地点关联巡检记录、照片与采样资料，整理现场台账 | `field-mining-records` |
+| [日报生成](skills/field/field-daily-report/SKILL.md) | 汇总各班次的施工进度、监测与交接事项，核对跨日记录和重复计量 | `field-daily-report` |
 | [矿山监测异常识别](skills/field/field-mining-monitoring/SKILL.md) | 标出异常时段、触发依据和数据缺口，列出优先复核的事件 | `field-mining-monitoring` |
-| [矿山现场问题研判](skills/field/field-mining-diagnosis/SKILL.md) | 对照工况、监测记录和适用条款，比较可能原因并提出复核建议 | `field-mining-diagnosis` |
-| [深地微震事件质检与班报](skills/field/field-microseismic-qc/SKILL.md) | 核对微震目录、爆破记录与停采时段，生成图表班报和逐条审计明细 | `field-microseismic-qc` |
+| [矿山现场问题研判](skills/field/field-mining-diagnosis/SKILL.md) | 结合工况、监测与适用条款开展工程问题研判，比较可能原因 | `field-mining-diagnosis` |
+| [深地微震事件质检与班报](skills/field/field-microseismic-qc/SKILL.md) | 核对爆破和停采记录，生成微震事件班报与逐条审计明细 | `field-microseismic-qc` |
+| [岩爆风险评估](skills/field/field-rockburst-risk-assessment/SKILL.md) | 按工程区段和时窗对照项目判据，汇总岩爆风险证据、冲突与复核事项 | `field-rockburst-risk-assessment` |
+| [应力场预测](skills/field/field-stress-prediction/SKILL.md) | 结合地应力实测和模型工况预测应力分布，核对验证误差及适用范围 | `field-stress-prediction` |
 
 现场技能用于整理证据和辅助复核。示例数据和阈值仅供演示，正式预警和现场处置由项目专业人员按批准方案决定。
 

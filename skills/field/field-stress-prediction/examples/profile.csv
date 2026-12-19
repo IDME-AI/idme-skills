@@ -1,0 +1,8 @@
+id,zone,station_m,role,stress_mpa
+P0,A,0,fit,12
+V1,A,25,check,13.5
+P1,A,50,fit,16
+T1,A,75,target,
+P2,A,100,fit,18
+T2,A,110,target,
+T3,B,75,target,

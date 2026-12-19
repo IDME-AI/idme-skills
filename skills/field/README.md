@@ -21,3 +21,21 @@
 > 请用 `$field-microseismic-qc` 运行内置合成示例，生成图表班报和逐条审计明细。说明爆破记录、重复事件和停采时段分别如何处理。
 
 示例参数仅用于演示。实际项目需使用经核实的监测方案与现场记录，正式预警和施工决策由项目专业人员负责。
+
+## 从各班记录汇总日报
+
+[日报生成](field-daily-report/SKILL.md)附有[跨日与更正示例](field-daily-report/references/reconciliation.md)。
+
+> 请用 `$field-daily-report` 将各班记录汇总成从早八点至次日早八点的生产日报。核对更正单、重复转报和累计进尺，标出未闭环事项。
+
+## 复核区段岩爆风险
+
+[岩爆风险评估](field-rockburst-risk-assessment/SKILL.md)按[项目判据与证据](field-rockburst-risk-assessment/references/assessment.md)形成待复核草稿。
+
+> 请用 `$field-rockburst-risk-assessment` 对照项目方案、地质记录和各班监测资料，逐段说明判据适用性、支持证据和缺项。把停采或爆破干扰导致无法分级的时段单列。
+
+## 估计剖面应力分布
+
+[应力场预测](field-stress-prediction/SKILL.md)提供[合成剖面数据](field-stress-prediction/examples/profile.csv)，可在没有现场资料时演示。
+
+> 请用 `$field-stress-prediction` 运行合成示例，报告目标点估计值与留出点误差。解释为何 T2 和 T3 不能给出预测值。

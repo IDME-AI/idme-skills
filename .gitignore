@@ -1,8 +1,13 @@
+# 技能运行结果
+outputs/
+
+# 本地 Python 环境
 __pycache__/
 *.py[cod]
 .venv/
 .env
 .env.*
+
+# 系统文件
 .DS_Store
 Thumbs.db
-outputs/

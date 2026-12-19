@@ -19,14 +19,14 @@
 
 ## 提交前检查
 
-更新[首页目录](README.md)和分类计数。重命名时同步修改调用示例和[迁移表](docs/migration.md)。新增脚本请附最小可运行样例，测试至少一项可核对的输出。
+更新[首页目录](../README.md)和分类计数。重命名时同步修改调用示例和对应链接。新增脚本请附最小可运行样例，测试至少一项可核对的输出。
 
 在仓库根目录用 Python 3.10 或更新版本运行以下命令。PyYAML 仅供仓库校验使用。
 
 ```sh
-python -m pip install -r requirements-dev.txt
+python -m pip install -r tools/requirements.txt
 python tools/validate.py
-python -m unittest discover -s tests -v
+python -m unittest discover -s tools/tests -v
 ```
 
-结构检查覆盖名称、元数据、本地链接和首页索引。示例测试会在临时目录中生成结果。提交变更时说明适用场景、验证方式以及旧用户是否需要迁移。
+结构检查覆盖名称、元数据、本地链接和首页索引。示例测试会在临时目录中生成结果。提交变更时说明适用场景和验证方式。

@@ -50,7 +50,8 @@ def check_links(path):
         dest = (path.parent / target.split("#")[0]).resolve()
         base = ROOT
         if path.is_relative_to(SKILLS):
-            base = SKILLS.joinpath(*path.relative_to(SKILLS).parts[:2])
+            # Category overviews link to the skills next to them.
+            base = SKILLS.joinpath(*path.parent.relative_to(SKILLS).parts[:2])
         require(dest.is_relative_to(base) and dest.exists(), path, f"bad link {target}")
 
 
@@ -68,8 +69,7 @@ def main():
             entries.add(folder / "SKILL.md")
         print(f"{category}: {len(folders)}")
     require(entries == set(SKILLS.rglob("SKILL.md")), SKILLS, "misplaced SKILL.md")
-    for path in [ROOT / "README.md", ROOT / "CONTRIBUTING.md",
-                 *(ROOT / "docs").rglob("*.md"), *SKILLS.rglob("*.md")]:
+    for path in [ROOT / "README.md", ROOT / ".github/CONTRIBUTING.md", *SKILLS.rglob("*.md")]:
         check_links(path)
     print(f"Validated {len(entries)} skills and local Markdown links.")
 
